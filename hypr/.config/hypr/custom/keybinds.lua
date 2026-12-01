@@ -45,7 +45,6 @@ hl.bind(
 
 -- Window management
 hl.bind("ALT + F4", hl.dsp.window.close(), { description = "Close active window" })
-hl.bind("ALT + SHIFT + F4", hl.dsp.exec_cmd("hyprctl kill"), { description = "Force kill" })
 hl.bind("SUPER + SHIFT + F", hl.dsp.window.float({ action = "toggle" }), { description = "Toggle float" })
 
 -- Resize window split ratios
